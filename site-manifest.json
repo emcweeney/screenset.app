@@ -1,0 +1,33 @@
+{
+  "site": "screenset.app",
+  "framework": "static-html",
+  "description": "ScreenSet product site — landing page for the macOS window-layout app. Hero, features, demo video, pricing, FAQ. Company identity lives on motivefx.com.",
+  "root": "htdocs",
+  "editable_files": {
+    "htdocs/index.html": "The entire landing page — hero, problem, features, demo, differentiators, pricing, FAQ, footer",
+    "htdocs/styles.css": "All site styles — dark theme, blue accent, card layout, responsive breakpoints"
+  },
+  "protected_files": [
+    "htdocs/images/favicon.png",
+    "htdocs/videos/screenset-demo.mp4",
+    ".gitignore"
+  ],
+  "assets_dir": "htdocs/images/",
+  "hosting": {
+    "provider": "cloudflare-workers",
+    "config": "wrangler.toml",
+    "ci": ".github/workflows/deploy-production.yml"
+  },
+  "external_links": {
+    "checkout": "https://motivefx.lemonsqueezy.com/checkout/buy/9b799caa-0750-4291-a2b6-7087e61c63b8",
+    "privacy": "https://motivefx.com/privacy-policy.html",
+    "terms": "https://motivefx.com/terms-of-service.html"
+  },
+  "notes": [
+    "Directory is screenset-app, not screenset.app — macOS Finder treats any .app directory as an application bundle. The domain is screenset.app.",
+    "Price appears in 4 places in index.html — hero note, Auto-Switch badge, pricing tier, FAQ. Keep in sync with LicenseConfig.priceLabel in the screenset repo and with the Lemon Squeezy product.",
+    "htdocs/downloads/ScreenSet.dmg is published here by screenset/deploy.sh. Do not hand-edit it; run that script after ./notarize.sh.",
+    "motivefx.com no longer hosts the DMG — it links here instead.",
+    "Privacy and Terms still point at motivefx.com. ScreenSet-specific versions would need writing before those links are moved."
+  ]
+}

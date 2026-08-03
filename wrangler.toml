@@ -1,0 +1,10 @@
+name = "screenset-app"
+compatibility_date = "2025-09-01"
+
+# Pure static site — no Worker script. Unlike motivefx.com, there is no contact
+# form here, so there's nothing to run server-side.
+[assets]
+directory = "./htdocs"
+
+[env.dev]
+name = "screenset-app-dev"

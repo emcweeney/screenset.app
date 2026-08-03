@@ -1,0 +1,6 @@
+.DS_Store
+.wrangler/
+node_modules/
+
+# Claude Code — local machine settings, not shared
+.claude/settings.local.json
