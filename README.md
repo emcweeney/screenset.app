@@ -41,7 +41,7 @@ cd ~/projects/screenset && ./notarize.sh && ./deploy.sh
 
 | Thing | Where | Why it matters |
 |---|---|---|
-| Checkout | Lemon Squeezy, pinned variant ID | Recreating the LS product changes the URL — update it here and in `LemonSqueezyValidator.swift`. |
+| Checkout | Polar checkout link (`buy.polar.sh/polar_cl_…`) | Recreating the link changes the URL — update it here and in `LicenseConfig.swift` (needs a new notarized build). |
 | Privacy / Terms | motivefx.com | ScreenSet-specific versions not yet written. |
 | Company site | motivefx.com | Links here; no longer hosts the download. |
 
@@ -58,7 +58,7 @@ pricing tier). It must stay in sync with:
 
 - `LicenseConfig.priceLabel` in the `screenset` repo — compiled into the app, so
   a change needs a new notarized build
-- the Lemon Squeezy product price
+- the Polar product price
 
-Change the app and this site first, then Lemon Squeezy last. The harmless
+Change the app and this site first, then Polar last. The harmless
 mismatch is the app advertising more than checkout charges, never the reverse.
